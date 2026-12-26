@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Play Console의 Play Games 서비스 프로젝트 ID(숫자).
+         순위표와 업적 ID는 lib/config/play_games_ids.dart 에 넣는다. -->
+    <string name="app_id" translatable="false">1024747783015</string>
+</resources>
